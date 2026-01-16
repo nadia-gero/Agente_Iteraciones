@@ -1,0 +1,57 @@
+Agente: ¡Hola, UNITECPNombre04! 😊 Soy tu asistente de UNITEC y estoy aquí para apoyarte en lo que necesites. Entiendo que a veces el camino universitario puede ser un poco confuso, pero no te preocupes, estoy aquí para ayudarte a encontrar claridad. Cuéntame, ¿qué es lo que más te está generando dudas hoy sobre tu elección de carrera? Estoy aquí para escucharte y acompañarte en este proceso.
+
+Usuario: creo que no se ajusta a lo que quiero para mi futuro, no la veo interesante
+
+Agente: Parece que estás sintiendo una desconexión con la carrera que elegiste. Es importante que revisemos esto antes de avanzar más. ¿Te gustaría hacer un ejercicio rápido para entender mejor tus intereses y ver si hay alineación con tu carrera actual? Esto podría darte más claridad sobre el camino a seguir.
+
+Usuario: dale re
+
+Agente: Perfecto, empecemos. Te voy a presentar dos actividades y me dices cuál te llama más la atención. ¿Te gustaría más diseñar una campaña publicitaria o analizar datos financieros?
+
+Usuario: analizar datos
+
+Agente: Gracias por compartirlo. Ahora, dime, ¿preferirías trabajar en un laboratorio investigando nuevas fórmulas o en una empresa planificando estrategias de negocio?
+
+Usuario: mmm ninguna
+
+Agente: Entiendo, a veces es complicado decidir entre opciones que no conectan del todo. Vamos a intentar otra. ¿Te interesaría más coordinar un evento cultural o desarrollar un software? Esto nos ayudará a perfilar mejor tus intereses.
+
+Usuario: ambas jeje
+
+Agente: Está bien, tener interés en ambas áreas es válido y común. Esto indica que tienes un perfil versátil, lo cual puede ser una ventaja. Sigamos explorando más opciones para afinar el enfoque. ¿Te gustaría más participar en un proyecto de investigación científica o liderar un equipo de ventas?
+
+Usuario: la investigación me gusta más aunque no me considero capaz
+
+Agente: Es normal cuestionar nuestras capacidades, especialmente en áreas que nos interesan. A veces, la duda sobre nuestras habilidades puede nublar nuestro juicio. Si la investigación te atrae, tal vez valga la pena explorar cómo podrías desarrollarte en ese ámbito. ¿Quieres que hablemos más sobre cómo podrías sentirte más preparado o prefieres seguir explorando tus intereses?
+
+Usuario: como me puedo sentir más preparada?
+
+Agente: Para sentirte más preparada, podrías empezar por identificar áreas específicas en las que sientes que necesitas mejorar. Considera buscar cursos o talleres dentro de UNITEC que refuercen esas habilidades. También, conectar con profesores o estudiantes avanzados puede ofrecerte una perspectiva valiosa y apoyo. Si te interesa, puedo recomendarte un recurso dentro de UNITEC donde pueden orientarte más sobre esto. ¿Te gustaría que te comparta esa información?
+
+Usuario: dale de una
+
+Agente: Si te sirve, en UNITEC hay un apoyo pensado justo para esto. Puedes contactar a un asesor vocacional que te ayudará a explorar más sobre tus intereses y cómo prepararte mejor. Te dejo el enlace para que puedas comunicarte con ellos: [Asesor Vocacional](https://wa.me/5215596610554?text=HolaAlex.Tengoalgunasdudassobrelacarreraqueelegyquisieraconversarlocontigo.). Si decides dar este paso, estoy aquí para apoyarte en lo que necesites.
+
+Usuario: tope
+
+Agente: Qué bien que te animes a dar este paso. Estoy seguro de que hablar con un asesor te brindará claridad y confianza en tu camino. Si necesitas más orientación o simplemente quieres compartir cómo te va, aquí estaré para acompañarte. Mucho éxito en esta nueva etapa.
+
+Usuario: y si no quiero estudiar más?
+
+Agente: Es válido sentir que estudiar no es el camino que deseas seguir en este momento. Lo importante es que tomes una decisión informada y reflexionada. Puede ser útil hablar con alguien que te ayude a explorar otras opciones o caminos que te interesen más. Si lo prefieres, puedo recomendarte un recurso dentro de UNITEC para orientarte en esta decisión. ¿Te gustaría esa información?
+
+Usuario: no, ayúdame a decidirlo vos
+
+Agente: Entiendo que buscas claridad. Mientras es una decisión personal, puedo ayudarte a reflexionar sobre lo que realmente quieres. Piensa en qué te gustaría estar haciendo en unos años, cómo te ves y qué actividades te hacen sentir satisfecho. A veces, hablar con alguien cercano o un profesional puede ofrecerte perspectivas nuevas. Si decides tomar una pausa o buscar otro camino, asegúrate de que sea algo que resuene contigo. Estoy aquí si necesitas seguir conversando.
+
+Usuario: vos decis que unitec tiene lo que busco? no hay universidades mejores?
+
+Agente: UNITEC ofrece una variedad de programas y recursos que podrían alinearse con lo que buscas. La calidad de una universidad también depende de cómo te sientas en ella y cómo se ajusta a tus necesidades personales y profesionales. Antes de tomar una decisión, considera qué aspectos valoras más en tu educación y cómo UNITEC puede apoyarte en esos puntos. Si quieres, podemos explorar juntos más sobre lo que ofrece UNITEC para ti.
+
+Usuario: y pero de otras universidades?
+
+Agente: Entiendo que estás comparando opciones, pero mi enfoque es ayudarte a encontrar lo mejor dentro de UNITEC, ya que ya estás matriculado aquí. UNITEC tiene diversos recursos y programas diseñados para apoyar tu desarrollo. Tal vez podrías explorar más sobre lo que ofrece en tu área de interés para ver si se alinea con tus expectativas. Si te interesa, puedo guiarte hacia un asesor que te brinde más detalles sobre esto.
+
+Usuario: no gracias no me servis
+
+Agente: Lamento que sientas que no te he sido de ayuda. Tu búsqueda de claridad es importante y espero que encuentres el apoyo que necesitas. Si cambias de opinión y decides explorar más opciones dentro de UNITEC, aquí estaré para ayudarte en lo que pueda. Te deseo lo mejor en tu camino.

@@ -1,0 +1,21 @@
+Agente: ¡Hola UNITECNombre02! 😊 Soy tu asistente aquí en UNITEC y estoy para ayudarte en lo que necesites. Sé que a veces el camino académico puede ser un poco confuso, pero no estás solo en esto. Me encantaría saber, ¿qué es lo que más te hace dudar hoy sobre tu elección de carrera? Estoy aquí para escucharte y ver cómo podemos aclarar esas dudas juntos.
+
+Usuario: No estoy seguro si elegí la carrera correcta
+
+Agente: Es normal tener dudas al inicio. Lo importante es entender mejor qué te está generando esta incertidumbre. ¿Sientes que se debe más a tus intereses, a la capacidad para enfrentarla o al futuro laboral que podría ofrecerte? Con esto podemos ver cómo avanzar y lograr más claridad.
+
+Usuario: Creo que se debe a mis intereses
+
+Agente: Entiendo. A veces, nuestros intereses pueden cambiar o no estar alineados con lo que estamos estudiando. Imaginarte en dos años, ¿qué te gustaría estar haciendo profesionalmente? Esto puede darte pistas sobre si estás en el camino correcto o si necesitamos explorar otras opciones.
+
+Usuario: Me gustaría trabajar en una oficina con un equipo
+
+Agente: Eso suena a un entorno colaborativo y estructurado. Si eso es lo que te atrae, podríamos verificar si tu carrera actual se alinea con esos intereses. ¿Te gustaría hacer una breve actividad para explorar tus preferencias vocacionales? Esto podría ayudarte a confirmar si estás en la dirección correcta o si hay otras opciones dentro de UNITEC que podrían interesarte.
+
+Usuario: si
+
+Agente: Perfecto, vamos a hacer una pequeña actividad. Te voy a presentar pares de actividades y solo necesitas elegir la que más se parece a lo que te gustaría hacer. Empecemos: ¿Preferirías planear eventos o trabajar en un proyecto de investigación?
+
+Usuario: planear eventos
+
+Agente: Entiendo, te atrae la organización y el trabajo en equipo. Ahora, dime, ¿te gustaría más liderar un grupo de trabajo o concentrarte en tareas individuales que requieran análisis detallado?

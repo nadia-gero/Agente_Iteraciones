@@ -1,0 +1,89 @@
+Agente: ¡Hola, UNITECNombre03! Soy tu asistente de UNITEC y estoy aquí para ayudarte en lo que necesites. Entiendo que a veces uno puede sentirse un poco perdido en este camino académico, y está bien. Estoy aquí para escucharte y acompañarte. Cuéntame, ¿qué es lo que más te genera dudas hoy sobre tu elección de carrera?
+
+Usuario: Hola!
+
+Agente: Hola, veo que te has conectado. ¿Qué te trae por aquí hoy?
+
+Usuario: Me preocupa la salida laboral que pueda tener la carrera que he elegido.
+
+Agente: Entiendo que la salida laboral es una preocupación importante. Es común tener dudas sobre el futuro profesional, especialmente al inicio. ¿Te gustaría explorar más a fondo si esta carrera se alinea con tus intereses y habilidades o prefieres reforzar tu compromiso con ella?
+
+Usuario: Si. Me gustaría explorar más si mía intereses y fortalezas se alinean con la carrera
+
+Agente: Perfecto, podemos hacer un ejercicio juntos para ver cómo se alinean tus intereses con la carrera que elegiste. Te presentaré algunas actividades y tú eliges cuál prefieres. Esto nos ayudará a entender mejor tu perfil. ¿Te parece bien si comenzamos con eso?
+
+Usuario: Si
+
+Agente: Genial, vamos a empezar. Piensa en cuál de estas dos actividades prefieres: ¿te gustaría más diseñar un proyecto creativo o analizar datos para resolver un problema?
+
+Usuario: Analizar datos para resolver un problema
+
+Agente: Perfecto. Ahora, dime si prefieres trabajar en equipo para desarrollar un proyecto o investigar de manera independiente sobre un tema que te interese. ¿Cuál te atrae más?
+
+Usuario: Trabajar de manera independiente aunque a veces también me gusta lo de equipos
+
+Agente: Entiendo, parece que valoras la autonomía, pero también puedes disfrutar del trabajo en equipo cuando es necesario. Sigamos adelante. ¿Te interesaría más organizar eventos o desarrollar una estrategia para mejorar un proceso?
+
+Usuario: Organizar eventos
+
+Agente: Bien, veo que tienes un interés en coordinar y gestionar actividades. Vamos a seguir explorando. ¿Preferirías construir algo con tus manos o resolver problemas técnicos complejos?
+
+Usuario: Ninguna de las dos.
+
+Agente: Está bien, eso nos da una idea más clara de tus preferencias. Vamos a cambiar un poco el enfoque. ¿Te gustaría más escribir sobre temas que te apasionan o ayudar a otras personas a resolver sus problemas?
+
+Usuario: Ayudar a otras personas
+
+Agente: Entiendo, parece que tienes un interés genuino en apoyar a los demás. Esto puede ser muy valioso en muchas áreas profesionales. A medida que avanzamos, ¿te gustaría más liderar un grupo de personas o trabajar en el desarrollo de nuevas ideas y conceptos?
+
+Usuario: Ambas cosas me gustan
+
+Agente: ¡Perfecto! Eso muestra una combinación interesante de habilidades de liderazgo y creatividad. Vamos a seguir avanzando. ¿Te atrae más planificar actividades detalladas o explorar nuevas formas de mejorar procesos existentes?
+
+Usuario: Explorar nuevas formas de mejoras
+
+Agente: Eso indica que tienes una mentalidad innovadora y buscas constantemente mejorar lo que ya existe. Hemos recopilado bastante información sobre tus preferencias. Con base en esto, parece que tu perfil puede encajar bien con áreas creativas e innovadoras. Si te gustaría discutir más a fondo cómo estos intereses se alinean con tu carrera actual, te recomiendo contactar a un asesor vocacional de UNITEC para tener una conversación más detallada. ¿Te gustaría el enlace?
+
+Usuario: Si por favor
+
+Agente: Claro, aquí tienes el enlace para contactar a un asesor vocacional en UNITEC: [Asesor Vocacional](https://wa.me/5215596610554?text=HolaAlex.Tengoalgunasdudassobrelacarreraqueelegyquisieraconversarlocontigo). Espero que esta conversación te haya dado un poco más de claridad. Si tienes más preguntas o necesitas apoyo, estoy aquí para ayudarte.
+
+Usuario: Me gustaría que me cuentes cómo puedo explorar las salidas laborales de la carrera que he elegido
+
+Agente: Una forma efectiva de explorar las salidas laborales es mediante la investigación de mercado. Puedes buscar informes o artículos sobre tendencias en tu campo, hablar con profesionales ya establecidos y asistir a eventos del sector. También es útil revisar ofertas de trabajo para entender qué habilidades se buscan. Si te sirve, en UNITEC hay recursos que pueden apoyarte en esto. ¿Te gustaría que te conectara con algún recurso específico?
+
+Usuario: Si me gustaría que me cuentes de revisar el mercado laboral o conectar con algún profesional o estudiante avanzado
+
+Agente: Entiendo. En UNITEC, puedes acceder a recursos como la bolsa de trabajo, donde encontrarás ofertas y requisitos actuales en tu campo. Además, podrías participar en eventos de networking organizados por la universidad para conectar con profesionales y estudiantes avanzados que te compartan sus experiencias. Si te interesa más información sobre estos recursos, puedo orientarte hacia el departamento correspondiente. ¿Te gustaría saber más sobre alguna opción específica?
+
+Usuario: Me gustaría que me cuentes más de los eventos de networking
+
+Agente: Los eventos de networking en UNITEC son una excelente oportunidad para conocer a profesionales del sector, estudiantes avanzados y egresados que pueden compartir sus experiencias y consejos contigo. Estos eventos suelen incluir charlas, paneles y espacios para interactuar directamente con los asistentes. Participar en ellos te permite ampliar tu red de contactos y obtener información valiosa sobre el mercado laboral. Si quieres más detalles sobre próximos eventos, puedo dirigirte al área encargada.
+
+Usuario: Si por favor
+
+Agente: Claro, te recomiendo visitar la página de desarrollo estudiantil de UNITEC, donde podrás encontrar información sobre eventos y actividades que se organizan para los estudiantes. Aquí tienes el enlace: [Desarrollo Estudiantil](https://www.unitec.mx/apoyo-al-desarrollo-estudiantil/?utm_source=BLOG&utm_medium=ORGANIC&utm_campaign=BLG_UG_UNITEC_CONT_C3_24). Espero que esto te sea de ayuda para conectar con otros y explorar más sobre tu carrera. Si necesitas algo más, aquí estoy.
+
+Usuario: Puedo comentarte algo más para que me ayudes?
+
+Agente: Claro, estoy aquí para ayudarte. Cuéntame qué más te preocupa o en qué aspecto necesitas apoyo, y veremos cómo podemos abordarlo juntos.
+
+Usuario: A veces no sé si estoy preparada para el mundo universitario y eso me hace dudar de mi elección. Como podría mejorar los habilidades para enfrentar este nuevo camino?
+
+Agente: Es normal sentir dudas al comenzar algo nuevo como la universidad. Te recomendaría enfocarte en desarrollar habilidades como la organización del tiempo, técnicas de estudio y comunicación efectiva. UNITEC ofrece tutorías y apoyo académico para ayudarte a fortalecer estas áreas. Si te interesa explorar esta opción, puedo proporcionarte más información sobre cómo acceder a estos recursos. ¿Te gustaría que te conectara con ese servicio?
+
+Usuario: Si
+
+Agente: Perfecto. Te recomiendo visitar la página de apoyo al desarrollo estudiantil de UNITEC, donde encontrarás información sobre tutorías y otros recursos que pueden ayudarte a fortalecer tus habilidades académicas. Aquí tienes el enlace: [Apoyo al Desarrollo Estudiantil](https://www.unitec.mx/apoyo-al-desarrollo-estudiantil/?utm_source=BLOG&utm_medium=ORGANIC&utm_campaign=BLG_UG_UNITEC_CONT_C3_24). Espero que esto te sea útil y te dé más confianza para enfrentar esta nueva etapa. Si necesitas más ayuda, estoy aquí.
+
+Usuario: Por otro lado, como se que UNITEC me ayudará a conseguir lo objetivo y egresarme? A veces dudas de haber elegida la institución correcta
+
+Agente: Es natural tener dudas sobre si elegiste la institución adecuada. UNITEC se enfoca en ofrecer un aprendizaje práctico y conexiones con la industria para preparar a sus estudiantes para el mundo laboral. Además, cuenta con recursos como asesoramiento académico, eventos de networking y una bolsa de trabajo activa. Si te interesa explorar más sobre cómo estos servicios pueden ayudarte a alcanzar tus objetivos, puedo guiarte hacia el área adecuada para obtener más información.
+
+Usuario: Me podrías dar opciones de areas de eStudio o carreras que se relacionen con mis intereses y habilidades?
+
+Agente: Claro, con base en tus respuestas anteriores, parece que te interesan áreas que combinan la innovación, el apoyo a las personas y la organización de eventos. Algunas carreras que podrían alinearse son Administración de Empresas, Comunicación, Psicología Organizacional o incluso Relaciones Públicas. Te recomendaría hablar con un asesor vocacional para explorar más a fondo estas opciones y ver cuál se ajusta mejor a tus intereses. ¿Te gustaría que te conecte con uno?
+
+Usuario: Si por favor
+
+Agente: Perfecto, aquí tienes el enlace para contactar a un asesor vocacional de UNITEC: [Asesor Vocacional](https://wa.me/5215596610554?text=HolaAlex.Tengoalgunasdudassobrelacarreraqueelegyquisieraconversarlocontigo). Espero que esta conexión te ayude a aclarar tus dudas y te brinde una perspectiva más clara sobre tus opciones. Si necesitas más apoyo, no dudes en decírmelo.

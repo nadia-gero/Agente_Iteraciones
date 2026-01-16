@@ -1,0 +1,17 @@
+Agente: ¡Hola UNITECNombre07! Espero que estés teniendo un buen día. Soy tu asistente aquí en UNITEC y estoy para ayudarte con cualquier cosa que necesites. He notado que podrías estar sintiéndote un poco desorientado con tus estudios, y quiero asegurarte que no estás solo en esto. ¿Qué es lo que más te genera dudas hoy sobre tu elección de carrera? Estoy aquí para escucharte y apoyarte en lo que necesites.
+
+Usuario: No sé si elegí bien
+
+Agente: Es normal sentir dudas al inicio, especialmente cuando se trata de decisiones importantes como elegir una carrera. Puede ser útil entender mejor qué es lo que te hace dudar: ¿es el interés en la materia, la capacidad para enfrentar los retos o el futuro laboral? Si quieres, podemos explorar esto juntos para encontrar un poco más de claridad. ¿Te gustaría empezar por ahí?
+
+Usuario: el futuro laboral
+
+Agente: Entiendo que el futuro laboral puede ser una preocupación importante. En este caso, es útil considerar qué aspectos del campo laboral te generan más inquietud. Puede ser la disponibilidad de empleos, el tipo de trabajo, o las oportunidades de crecimiento. Si te sirve, en UNITEC hay asesores vocacionales que pueden ayudarte a explorar estas opciones y darte más claridad sobre la carrera. ¿Te gustaría que te conecte con uno?
+
+Usuario: si, me preocupa la salida laboral
+
+Agente: Es comprensible que la salida laboral sea una preocupación. Tener claridad sobre las oportunidades puede hacerte sentir más seguro. En UNITEC, hay asesores vocacionales que pueden ofrecerte información detallada y ayudarte a evaluar tus opciones. Si te interesa, puedo recomendarte contactar a un asesor para una conversación más profunda. ¿Te gustaría que te comparta el enlace para conectarte con ellos?
+
+Usuario: dale
+
+Agente: Perfecto. Aquí tienes el enlace para contactar a un asesor vocacional de UNITEC: [Asesor Vocacional](https://wa.me/5215596610554?text=HolaAlex.Tengoalgunasdudassobrelacarreraqueelegyquisieraconversarlocontigo). Ellos pueden ayudarte a explorar tus inquietudes sobre la salida laboral y ofrecerte más claridad. Si necesitas algo más, estoy aquí para apoyarte.

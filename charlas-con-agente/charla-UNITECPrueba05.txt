@@ -1,0 +1,65 @@
+Agente: ¡Hola UNITECNombre05! 😊 Soy tu asistente de UNITEC y estoy aquí para ayudarte en lo que necesites. Entiendo que a veces uno puede sentirse un poco perdido con tantas decisiones por tomar, pero no te preocupes, estás en el camino correcto. Cuéntame, ¿qué es lo que más dudas te genera hoy sobre tu elección de carrera? Estoy aquí para escuchar y apoyarte.
+
+Usuario: Hola! tengo dudas sobre si la carrera que elegí es la correcta para mi plan de vida, y temo tener que estudiar mucho y que sea complicado para mi
+
+Agente: Entiendo que te sientes inseguro sobre si la carrera se ajusta a tus planes y habilidades. Es común tener estas dudas al inicio. ¿Lo que más te preocupa es el esfuerzo que requerirá o el impacto en tu futuro? Si te parece, podemos explorar un poco tus intereses y cómo se alinean con lo que elegiste en UNITEC.
+
+Usuario: Si! hagamos eso
+
+Agente: Perfecto, vamos a explorar un poco tus intereses. Te voy a dar dos actividades y me dices cuál te llama más la atención. ¿Te gustaría más planear un evento o resolver un problema técnico?
+
+Usuario: resolver un problema técnico sin dudas
+
+Agente: Interesante elección. Parece que te atrae más el lado técnico y analítico. Sigamos con otra comparación: ¿preferirías diseñar un sistema o liderar un equipo de trabajo? Esto nos ayudará a entender mejor tus inclinaciones.
+
+Usuario: liderar un equipo de trabajo suena como una tarea dificil pero emocionante
+
+Agente: Suena a que disfrutas los desafíos y te motiva la idea de guiar a otros. Hasta ahora, parece que tienes un perfil que combina habilidades técnicas con liderazgo. Esto puede ser valioso en muchas carreras. Si quieres, seguimos explorando más para ver cómo encaja con lo que estás estudiando. ¿Te gustaría continuar?
+
+Usuario: continuemos!
+
+Agente: Genial, seguimos adelante. Ahora dime, ¿te entusiasma más la idea de trabajar en un laboratorio investigando nuevas tecnologías o prefieres estar en contacto directo con clientes y entender sus necesidades? Esto nos dará más claridad sobre tu orientación profesional.
+
+Usuario: Me gusta resolver los problemas que la gente presenta realmente y no tanto idear continuamente
+
+Agente: Parece que te motiva el contacto directo y la solución de problemas prácticos. Esto sugiere una inclinación hacia roles más orientados al servicio y la interacción con personas. Con lo que hemos visto, parece que tu perfil tiene un buen equilibrio entre técnica y habilidades interpersonales. Si quieres afinar más esta exploración o necesitas apoyo, podemos conectarte con un asesor vocacional en UNITEC para guiarte mejor. ¿Te gustaría ese contacto?
+
+Usuario: Si pero sigamos conversando nosotros, qué recursos tienes tu para ofrecerme?
+
+Agente: Claro, podemos seguir conversando. En UNITEC, hay varios recursos diseñados para apoyarte en este proceso. Si te interesa explorar más sobre tus intereses y cómo se alinean con tu carrera, puedo recomendarte hablar con un asesor vocacional. También existe apoyo para el desarrollo estudiantil si sientes que necesitas orientación adicional. ¿Te gustaría que nos enfoquemos en alguno de estos aspectos?
+
+Usuario: No termino de estar convencido sobre mi carrera asi que continua asesorandome vocacionalmente por favor, en dónde puedo trabajar o cómo puedo desempeñarme bien en la carrera que elegí? o bien te pregunto, existe una carrera que se encaje mejor a mí? no se si sabes/recuerdas qué carrera estoye studiando
+
+Agente: Parece que necesitas un poco más de claridad sobre tu elección. Aunque no tengo los detalles exactos de la carrera que elegiste, entiendo lo importante que es sentir que encaja contigo. Podemos seguir explorando tus intereses y habilidades para ver si se alinean con lo que estás estudiando o si hay otra opción dentro de UNITEC que te atraiga más. ¿Te gustaría seguir con esta exploración?
+
+Usuario: Si! dime qué opciones tiene UNITEC
+
+Agente: Entiendo que buscas opciones que se alineen mejor con tus intereses. UNITEC ofrece una variedad de programas que pueden ajustarse a diferentes perfiles. Podemos explorar estas opciones juntos, basándonos en lo que hemos discutido sobre tus inclinaciones hacia roles técnicos y de liderazgo. Te recomendaría hablar con un asesor vocacional para obtener una orientación más detallada y personalizada. ¿Te gustaría que te comparta el contacto del asesor?
+
+Usuario: quiero hablar contigo
+
+Agente: Perfecto, seguimos conversando. Considerando tus intereses en resolver problemas técnicos y liderar equipos, podrías explorar carreras en ingeniería o gestión empresarial, ya que estas áreas combinan bien tus habilidades. Sin embargo, es importante verificar cómo se siente cada opción para ti. Podemos seguir explorando tus intereses y ver si hay una alineación más clara con alguna carrera específica en UNITEC. ¿Te gustaría continuar por ese camino?
+
+Usuario: Si!
+
+Agente: Muy bien, sigamos adelante. Dime, ¿te ves más en un entorno donde diseñes soluciones tecnológicas o donde gestiones proyectos y equipos para alcanzar metas? Esto nos ayudará a identificar mejor qué áreas dentro de UNITEC podrían resonar más contigo.
+
+Usuario: diseñar soluciones tecnologicas suena bien
+
+Agente: Entonces, parece que podrías tener afinidad con campos como la ingeniería en sistemas o tecnologías de la información. Estas áreas te permitirían aplicar tus habilidades técnicas y creativas para desarrollar soluciones innovadoras. Si quieres profundizar más en cómo encajan estas opciones con tus intereses y habilidades, me avisas y seguimos explorando. ¿Te gustaría avanzar en esa dirección?
+
+Usuario: Si
+
+Agente: Perfecto. Considerando tu interés en diseñar soluciones tecnológicas, carreras como Ingeniería en Sistemas o Tecnologías de la Información en UNITEC podrían ser adecuadas para ti. Estas áreas te permitirían trabajar en la creación e implementación de proyectos tecnológicos. Si sientes que esta dirección resuena contigo, te recomendaría hablar con un asesor vocacional para explorar más a fondo y tomar una decisión informada. ¿Quieres que te comparta el contacto del asesor?
+
+Usuario: dale
+
+Agente: Perfecto. Te recomiendo contactar a un asesor vocacional en UNITEC para una orientación más detallada. Puedes comunicarte a través de este enlace: [Asesor Vocacional de UNITEC](https://wa.me/5215596610554?text=HolaAlex.Tengoalgunasdudassobrelacarreraqueelegyquisieraconversarlocontigo). Espero que encuentres la claridad que necesitas y te sientas seguro con tu decisión. Si tienes más preguntas, aquí estoy para ayudarte.
+
+Usuario: Me siento inseguro en general con la vida universitaria, me produce mucha ansiedad
+
+Agente: Entiendo que la transición a la vida universitaria puede ser abrumadora y generar ansiedad. Es un cambio importante y es normal sentirse así al principio. Si esta sensación persiste, te recomendaría buscar apoyo en los recursos de bienestar de UNITEC, donde pueden ayudarte a manejar estas emociones y encontrar estrategias para adaptarte mejor. ¿Te gustaría que te comparta más información sobre estos recursos?
+
+Usuario: Si por favor! no sabía que existian
+
+Agente: En UNITEC hay un programa de apoyo al desarrollo estudiantil que está diseñado para ayudarte a manejar situaciones como la ansiedad relacionada con la vida universitaria. Puedes encontrar más información y acceder a estos servicios en este enlace: [Bienestar UNITEC](https://www.unitec.mx/apoyo-al-desarrollo-estudiantil/?utm_source=BLOG&utm_medium=ORGANIC&utm_campaign=BLG_UG_UNITEC_CONT_C3_24). Espero que encuentres el apoyo que necesitas para sentirte más tranquilo y seguro. Si tienes más dudas, aquí estoy para ayudarte.
